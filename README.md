@@ -1,11 +1,10 @@
-<!-- AUTO-GENERATED-CONTENT:START (STARTER) -->
-<p align="center">
-  <a href="https://www.gatsbyjs.org">
-    <img alt="Gatsby" src="https://www.gatsbyjs.org/monogram.svg" width="60" />
-  </a>
-</p>
-<h1 align="center">
-  Christopher Obando's Personal Website
-</h1>
+# Personal website v3
 
-Check it out: https://www.chrisjobando.com
+> [!NOTE]
+> This is version 3 of my personal website, kept as an archive. The current site is [chrisobando.dev](https://chrisobando.dev).
+
+Built with Gatsby, React and Sass.
+
+## Run it locally
+
+Run `npm install`, then `npm run develop`. This hasn't been tested recently, and the 2020 dependencies may need an older version of Node.
